@@ -1,9 +1,4 @@
-import React, { useState, useEffect } from 'react';
- 
 function Home() {
-  const [time, setTime] = useState('');
-
- 
   return (
     <section id="home" className="ez-hero">
  
@@ -29,16 +24,24 @@ function Home() {
  
         {/* Center tagline */}
         <div className="ez-hero__center">
+          <p className="ez-hero__eyebrow">Frontend developer · RHCSA certified</p>
+          <h1 className="ez-hero__title">
+            I build clear, useful<br />
+            <span>digital experiences.</span>
+          </h1>
           <p className="ez-hero__tagline">
-           Growing through projects, problem-solving, and continuous learning<br/>
-           Building skills through real projects and practical experience.
+            I turn ideas into responsive web experiences with thoughtful design,
+            reliable code, and a practical systems mindset.
           </p>
-          <a href="#projects" className="ez-hero__view-work">
-            View Projects
-            <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
-              <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
-            </svg>
-          </a>
+          <div className="ez-hero__actions">
+            <a href="#projects" className="ez-hero__primary-btn">
+              Explore projects
+              <svg width="14" height="14" viewBox="0 0 16 16" fill="none">
+                <path d="M3 13L13 3M13 3H5M13 3V11" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"/>
+              </svg>
+            </a>
+            <a href="#about" className="ez-hero__secondary-btn">About me</a>
+          </div>
         </div>
       </div>
  

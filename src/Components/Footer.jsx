@@ -80,7 +80,7 @@ function Footer() {
  
       {/* Bottom bar */}
       <div className="ez-footer__bottom">
-        <p>© 2025 Arun Kumar R. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Arun Kumar R. All rights reserved.</p>
         <div className="ez-footer__bottom-links">
           <a href="#">Privacy Policy</a>
           <a href="#">Terms & Conditions</a>

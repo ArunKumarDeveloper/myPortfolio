@@ -30,7 +30,7 @@ function Resume() {
             className="ez-resume__expand-link"
             aria-label="Download resume"
           >↗</a>
-          <h3 className="ez-resume__award-title">RHCSA Certified 2024</h3>
+          <h3 className="ez-resume__award-title">RHCSA Certified 2026</h3>
           <p className="ez-resume__award-desc">
             Certified by Red Hat — the globally recognized standard for Linux system administration excellence. Earned through hands-on lab exams covering storage, security, and network management.
           </p>
@@ -49,7 +49,7 @@ function Resume() {
           {/* Mini overview items — plain background only, no bars */}
           <div className="ez-resume__overview-items">
             <div className="ez-resume__ov-item">
-              <strong>Technical Support</strong>
+              <strong>Customer  Support</strong>
               <p>1.8 yrs · Jumbotail · 91% CSAT · 100+ daily issues resolved</p>
             </div>
             <div className="ez-resume__ov-item">

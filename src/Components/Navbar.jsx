@@ -27,13 +27,13 @@ function Navbar() {
       <nav className={`ez-nav ${scrolled ? 'ez-nav--scrolled' : ''} ${isMenuOpen ? 'ez-nav--open' : ''}`}>
         {/* Logo */}
         <div className="ez-nav__logo">
-          <a href="#home">
-            <span className="ez-nav__logo-text"><img src="./logo.png"></img></span>
+          <a href="#home" aria-label="Arun Kumar R - home">
+            <span className="ez-nav__logo-text"><img src="/logo.png" alt="" /></span>
           </a>
         </div>
 
         {/* Center Links */}
-        <ul className={`ez-nav__links ${isMenuOpen ? 'ez-nav__links--open' : ''}`} ref={navLinksRef}>
+        <ul id="primary-navigation" className={`ez-nav__links ${isMenuOpen ? 'ez-nav__links--open' : ''}`} ref={navLinksRef}>
           <li><a href="#home" onClick={closeMenu}>Home</a></li>
 <li><a href="#about" onClick={closeMenu}>About</a></li>
 <li><a href="#projects" onClick={closeMenu}>Projects</a></li>
@@ -46,7 +46,7 @@ function Navbar() {
 
   {/* Contact Buttons - Hidden on Mobile */}
   <a href="#contact" className="ez-nav__contact-btn">
-    Contact Us
+    Contact 
   </a>
 
   <a
@@ -95,7 +95,9 @@ function Navbar() {
     }`}
     ref={hamburgerRef}
     onClick={toggleMenu}
-    aria-label="Menu"
+    aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+    aria-expanded={isMenuOpen}
+    aria-controls="primary-navigation"
   >
     <span></span>
     <span></span>

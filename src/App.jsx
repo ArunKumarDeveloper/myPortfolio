@@ -6,21 +6,13 @@ import Projects from './Components/Projects';
 import Skills from './Components/Skills';
 import Resume from './Components/Resume';
 import Certificates from './Components/Certificates'
-import { useEffect } from 'react';
 import './App.css';
 import Footer from './Components/Footer';
 
 function App() {
-  useEffect(() => {
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}, []);
- window.addEventListener('scroll', () => {
-     document.getElementById('custom-navbar')
-       .classList.toggle('scrolled', window.scrollY > 60);
-   });
   return (
     <div className="portfolio-viewport"> 
-<Loader>
+      <Loader>
       <Navbar />
       <Home />
       <About />
